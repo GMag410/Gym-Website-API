@@ -1,0 +1,97 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SD468525\\source\\repos\\ShopApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EBBCEEE3-DC4D-47F0-9A5B-E87CBE18C06E}|..\\Shop.Infrastructure\\Shop.Infrastructure.csproj|c:\\users\\sd468525\\source\\repos\\shop.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E1074E-6150-4CB7-BE93-322E092E0E2C}|..\\Shop.Core\\Shop.Core.csproj|c:\\users\\sd468525\\source\\repos\\shop.core\\mappings\\contactprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E1074E-6150-4CB7-BE93-322E092E0E2C}|..\\Shop.Core\\Shop.Core.csproj|c:\\users\\sd468525\\source\\repos\\shop.core\\model\\deliveryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBBCEEE3-DC4D-47F0-9A5B-E87CBE18C06E}|..\\Shop.Infrastructure\\Shop.Infrastructure.csproj|c:\\users\\sd468525\\source\\repos\\shop.infrastructure\\repository\\implementation\\contactmessagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0209845-F9D6-424E-9FB0-B8C5E49BAC45}|ShopApi.csproj|c:\\users\\sd468525\\source\\repos\\shopapi\\services\\implementation\\contactmessageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0209845-F9D6-424E-9FB0-B8C5E49BAC45}|ShopApi.csproj|solutionrelative:services\\implementation\\contactmessageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\SD468525\\source\\repos\\Shop.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "..\\Shop.Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\SD468525\\source\\repos\\Shop.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "..\\Shop.Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAABcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T12:42:41.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ContactProfile.cs",
+              "DocumentMoniker": "C:\\Users\\SD468525\\source\\repos\\Shop.Core\\Mappings\\ContactProfile.cs",
+              "RelativeDocumentMoniker": "..\\Shop.Core\\Mappings\\ContactProfile.cs",
+              "ToolTip": "C:\\Users\\SD468525\\source\\repos\\Shop.Core\\Mappings\\ContactProfile.cs",
+              "RelativeToolTip": "..\\Shop.Core\\Mappings\\ContactProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T12:42:37.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DeliveryItem.cs",
+              "DocumentMoniker": "C:\\Users\\SD468525\\source\\repos\\Shop.Core\\Model\\DeliveryItem.cs",
+              "RelativeDocumentMoniker": "..\\Shop.Core\\Model\\DeliveryItem.cs",
+              "ToolTip": "C:\\Users\\SD468525\\source\\repos\\Shop.Core\\Model\\DeliveryItem.cs",
+              "RelativeToolTip": "..\\Shop.Core\\Model\\DeliveryItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T12:42:35.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ContactMessageRepository.cs",
+              "DocumentMoniker": "C:\\Users\\SD468525\\source\\repos\\Shop.Infrastructure\\Repository\\Implementation\\ContactMessageRepository.cs",
+              "RelativeDocumentMoniker": "..\\Shop.Infrastructure\\Repository\\Implementation\\ContactMessageRepository.cs",
+              "ToolTip": "C:\\Users\\SD468525\\source\\repos\\Shop.Infrastructure\\Repository\\Implementation\\ContactMessageRepository.cs",
+              "RelativeToolTip": "..\\Shop.Infrastructure\\Repository\\Implementation\\ContactMessageRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T12:42:19.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ContactMessageService.cs",
+              "DocumentMoniker": "C:\\Users\\SD468525\\source\\repos\\ShopApi\\Services\\Implementation\\ContactMessageService.cs",
+              "RelativeDocumentMoniker": "Services\\Implementation\\ContactMessageService.cs",
+              "ToolTip": "C:\\Users\\SD468525\\source\\repos\\ShopApi\\Services\\Implementation\\ContactMessageService.cs",
+              "RelativeToolTip": "Services\\Implementation\\ContactMessageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T12:42:14.06Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
